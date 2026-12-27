@@ -1,0 +1,18 @@
+--- a/packages/markitdown/src/markitdown/converters/_zip_converter.py
++++ b/packages/markitdown/src/markitdown/converters/_zip_converter.py
+@@ -39,6 +39,15 @@
+     # 1. Use explicit user/caller provided metadata encoding if given
+     if metadata_encoding:
+         try:
++            # On Windows a legacy trail byte may already look like a separator.
++            # Recover it only if separator normalization alone explains the change.
++            if (
++                os.sep == "\\"
++                and entry.orig_filename != name
++                and entry.orig_filename.replace("\\", "/") == name
++            ):
++                decoded = entry.orig_filename.encode("cp437").decode(metadata_encoding)
++                return decoded.replace("\\", "/")
+             return raw_bytes.decode(metadata_encoding)
+         except (UnicodeDecodeError, LookupError):
+             pass

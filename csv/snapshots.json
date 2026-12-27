@@ -1,0 +1,174 @@
+[
+  {
+    "name": "base",
+    "commit": "c2a4dc1d00b894c362dc4687db11f28a6253df93",
+    "sha256": "41b0e150e3f923e718c78a0a3bc150ce4770e4025bd10f08a629e380fd20d854",
+    "summary": {
+      "utf8": {
+        "plans": 9147,
+        "readWrong": 2320,
+        "readDiagnosticsOnly": 165,
+        "duplexWrong": 2320,
+        "wholeFailed": 0
+      },
+      "utf16le": {
+        "plans": 14318,
+        "readWrong": 7664,
+        "readDiagnosticsOnly": 300,
+        "duplexWrong": 7664,
+        "wholeFailed": 0
+      },
+      "malformed": {
+        "plans": 2505,
+        "unexpectedControls": 0,
+        "repeatedCode": 974,
+        "otherCodes": 0,
+        "dataMismatch": 0
+      },
+      "orders": {
+        "buffers": [
+          303,
+          76,
+          18,
+          5
+        ],
+        "predecoded": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rowCountErrors": 0
+      }
+    }
+  },
+  {
+    "name": "pr1238",
+    "commit": "e1f115bc6a11580fdef3af95e38a74fe80f18d43",
+    "sha256": "b46dbe13906674506f0635dc28b268ca632a3956f8d40610ce4092b2e34627ad",
+    "summary": {
+      "utf8": {
+        "plans": 9147,
+        "readWrong": 0,
+        "readDiagnosticsOnly": 271,
+        "duplexWrong": 0,
+        "wholeFailed": 0
+      },
+      "utf16le": {
+        "plans": 14318,
+        "readWrong": 0,
+        "readDiagnosticsOnly": 482,
+        "duplexWrong": 0,
+        "wholeFailed": 0
+      },
+      "malformed": {
+        "plans": 2505,
+        "unexpectedControls": 0,
+        "repeatedCode": 974,
+        "otherCodes": 0,
+        "dataMismatch": 0
+      },
+      "orders": {
+        "buffers": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "predecoded": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rowCountErrors": 0
+      }
+    }
+  },
+  {
+    "name": "pr1127",
+    "commit": "24b58d7d550610bbd1af21961c19ed190bc5dfb7",
+    "sha256": "0d2fa72bb9432f2e6497b602f3d8ebd37bd8de7d430537aa22de3b0eef281abb",
+    "summary": {
+      "utf8": {
+        "plans": 9147,
+        "readWrong": 2320,
+        "readDiagnosticsOnly": 0,
+        "duplexWrong": 2320,
+        "wholeFailed": 0
+      },
+      "utf16le": {
+        "plans": 14318,
+        "readWrong": 7664,
+        "readDiagnosticsOnly": 118,
+        "duplexWrong": 7664,
+        "wholeFailed": 0
+      },
+      "malformed": {
+        "plans": 2505,
+        "unexpectedControls": 0,
+        "repeatedCode": 508,
+        "otherCodes": 0,
+        "dataMismatch": 0
+      },
+      "orders": {
+        "buffers": [
+          303,
+          76,
+          18,
+          5
+        ],
+        "predecoded": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rowCountErrors": 0
+      }
+    }
+  },
+  {
+    "name": "pr1169",
+    "commit": "e1631037810403c6c4738131f1a8d00be4ac29e7",
+    "sha256": "7ce6ac086a6a577c4428f7616581a1248d53f15b489152845a65b532b6c7059b",
+    "summary": {
+      "utf8": {
+        "plans": 9147,
+        "readWrong": 2320,
+        "readDiagnosticsOnly": 0,
+        "duplexWrong": 2320,
+        "wholeFailed": 0
+      },
+      "utf16le": {
+        "plans": 14318,
+        "readWrong": 7664,
+        "readDiagnosticsOnly": 118,
+        "duplexWrong": 7664,
+        "wholeFailed": 0
+      },
+      "malformed": {
+        "plans": 2505,
+        "unexpectedControls": 0,
+        "repeatedCode": 0,
+        "otherCodes": 0,
+        "dataMismatch": 0
+      },
+      "orders": {
+        "buffers": [
+          303,
+          76,
+          18,
+          5
+        ],
+        "predecoded": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rowCountErrors": 0
+      }
+    }
+  }
+]

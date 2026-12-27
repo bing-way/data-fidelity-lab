@@ -1,0 +1,124 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows",
+  "converter_sha256_lf": "1c82926a1fba541a67d32c7f12323433566cb9654307ffe1ca033a0ae246242a",
+  "groups": {
+    "trail_cp932": {
+      "cases": 50,
+      "stdlib_ok": 50,
+      "heading_ok": 0,
+      "body_ok": 50
+    },
+    "ascii": {
+      "cases": 12,
+      "stdlib_ok": 12,
+      "heading_ok": 12,
+      "body_ok": 12
+    },
+    "flagged_utf8": {
+      "cases": 9,
+      "stdlib_ok": 9,
+      "heading_ok": 9,
+      "body_ok": 9
+    },
+    "trail_gbk": {
+      "cases": 118,
+      "stdlib_ok": 118,
+      "heading_ok": 0,
+      "body_ok": 118
+    },
+    "trail_big5": {
+      "cases": 88,
+      "stdlib_ok": 88,
+      "heading_ok": 0,
+      "body_ok": 88
+    },
+    "legacy_control": {
+      "cases": 6,
+      "stdlib_ok": 6,
+      "heading_ok": 6,
+      "body_ok": 6
+    }
+  },
+  "distinct_trail_archives": 125,
+  "examples": {
+    "first_failure_trail_cp932": {
+      "codec": "cp932",
+      "expected": "\u2015.txt",
+      "bytes": "815c2e747874",
+      "normalized": "\u00fc/.txt",
+      "original": "\u00fc\\.txt",
+      "stdlib_ok": true,
+      "headings": [
+        "\u0411/.txt"
+      ],
+      "heading_ok": false,
+      "body_ok": true
+    },
+    "cp932": {
+      "codec": "cp932",
+      "expected": "\u8868.txt",
+      "bytes": "955c2e747874",
+      "normalized": "\u00f2/.txt",
+      "original": "\u00f2\\.txt",
+      "stdlib_ok": true,
+      "headings": [
+        "\u0425/.txt"
+      ],
+      "heading_ok": false,
+      "body_ok": true
+    },
+    "first_failure_trail_gbk": {
+      "codec": "gbk",
+      "expected": "\u4e57.txt",
+      "bytes": "815c2e747874",
+      "normalized": "\u00fc/.txt",
+      "original": "\u00fc\\.txt",
+      "stdlib_ok": true,
+      "headings": [
+        "\u0411/.txt"
+      ],
+      "heading_ok": false,
+      "body_ok": true
+    },
+    "gbk": {
+      "codec": "gbk",
+      "expected": "\u8aa0.txt",
+      "bytes": "d55c2e747874",
+      "normalized": "\u2552/.txt",
+      "original": "\u2552\\.txt",
+      "stdlib_ok": true,
+      "headings": [
+        "\uff95/.txt"
+      ],
+      "heading_ok": false,
+      "body_ok": true
+    },
+    "first_failure_trail_big5": {
+      "codec": "big5",
+      "expected": "\ufe4f.txt",
+      "bytes": "a15c2e747874",
+      "normalized": "\u00ed/.txt",
+      "original": "\u00ed\\.txt",
+      "stdlib_ok": true,
+      "headings": [
+        "\u06f0/.txt"
+      ],
+      "heading_ok": false,
+      "body_ok": true
+    },
+    "big5": {
+      "codec": "big5",
+      "expected": "\u529f.txt",
+      "bytes": "a55c2e747874",
+      "normalized": "\u00d1/.txt",
+      "original": "\u00d1\\.txt",
+      "stdlib_ok": true,
+      "headings": [
+        "\u06f4/.txt"
+      ],
+      "heading_ok": false,
+      "body_ok": true
+    }
+  }
+}
