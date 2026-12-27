@@ -86,7 +86,16 @@ def backups():
                 assert row["different_bytes"] == row["in_preserved_group"] == expected
                 assert row["different_matching_initial"] == expected
                 assert all(row[k] == 0 for k in ("missing", "extra", "missing_dirs", "extra_dirs"))
-    print("Backups: manifests, reread controls and ZIP outcomes agree with the reports")
+    long_run = read("backups", "ten-snapshots.json")
+    assert long_run["files_per_snapshot"] == 10000 and long_run["snapshots"] == 10
+    assert set(long_run["results"]) == set(a["results"])
+    for rows in long_run["results"].values():
+        assert [r["generation"] for r in rows] == list(range(9, -1, -1))
+        for row in rows:
+            assert row["paths"] == 10000
+            assert row["different_bytes"] == row["in_preserved_group"] == (100 if row["generation"] else 0)
+            assert all(row[k] == 0 for k in ("missing", "extra", "missing_dirs", "extra_dirs"))
+    print("Backups: 30 large restores, paired controls and ZIP outcomes agree with the reports")
 
 
 if __name__ == "__main__":

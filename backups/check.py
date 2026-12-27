@@ -4,7 +4,9 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PAIRED = {(300, 2, False): "paired-default.json", (300, 2, True): "paired-reread.json"}
+BASELINES = {(300, 2, False): "paired-default.json",
+             (300, 2, True): "paired-reread.json",
+             (10000, 10, False): "ten-snapshots.json"}
 TOOLS = ("restic", "kopia", "rustic")
 
 
@@ -43,13 +45,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("reports", type=Path, nargs="*", help="fresh JSON reports to check")
     args = parser.parse_args()
-    for path in args.reports or [HERE / name for name in PAIRED.values()]:
+    for path in args.reports or [HERE / name for name in BASELINES.values()]:
         report = read(path)
         workload = fingerprint(report)
-        if workload not in PAIRED:
+        if workload not in BASELINES:
             parser.error(f"No baseline for {workload}")
-        baseline = read(HERE / PAIRED[workload])
-        if report.get("executables_sha256") != baseline.get("executables_sha256"):
+        baseline = read(HERE / BASELINES[workload])
+        if args.reports and report.get("executables_sha256") != read(HERE / "paired-default.json")["executables_sha256"]:
             print("Note: executable digests differ or are missing. Comparing measurements only.")
         inspect(report, baseline)
 

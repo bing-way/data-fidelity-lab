@@ -1,0 +1,425 @@
+{
+  "platform": "Windows",
+  "python": "3.12.14",
+  "files_per_snapshot": 10000,
+  "snapshots": 10,
+  "results": {
+    "restic": [
+      {
+        "generation": 9,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 8,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 7,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 6,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 5,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 4,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 3,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 2,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 1,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 0,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "examples": []
+      }
+    ],
+    "kopia": [
+      {
+        "generation": 9,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 8,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 7,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 6,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 5,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 4,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 3,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 2,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 1,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 0,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "examples": []
+      }
+    ],
+    "rustic": [
+      {
+        "generation": 9,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 8,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 7,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 6,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 5,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 4,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 3,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 2,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 1,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 100,
+        "in_preserved_group": 100,
+        "examples": [
+          "batch-000/7[1]/item-00007.bin",
+          "batch-000/7[1]/item-00015.bin"
+        ]
+      },
+      {
+        "generation": 0,
+        "paths": 10000,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "examples": []
+      }
+    ]
+  }
+}

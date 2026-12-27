@@ -4,6 +4,18 @@ On Windows NTFS, three backup tools restored **all 300 files** in each snapshot.
 
 The experiment tests a backup and restore **together**. A snapshot can faithfully restore the data it recorded and still differ from the source at backup time. This can matter with build outputs or synchronized data whose modification times are deliberately preserved.
 
+## Thirty complete restores
+
+Each of the three tools backed up a 10,000-file tree ten times. We restored all ten versions in reverse order after the last update, comparing **300,000 file versions** to manifests taken directly from the source. Generation 0 came back clean. All nine later snapshots showed the same pattern.
+
+| Ordinary scans | Compared | Changed content in generation 0 | Mismatches in each generation 1–9 | Total mismatches | Missing or extra files and directories |
+|---|---:|---:|---:|---:|---:|
+| restic | 100,000 | 0 | 100 | 900 | 0 |
+| Kopia | 100,000 | 0 | 100 | 900 | 0 |
+| rustic | 100,000 | 0 | 100 | 900 | 0 |
+
+The 2,700 differing versions correspond to the **same 100 paths** edited in place nine times and restored with three tools. Every other file matched, including the same-size edits with an advanced timestamp. [Per-snapshot data](ten-snapshots.json) record counts and example paths. This run used ordinary scans and predates the runner's explicit mode, binary digest and initial-content match fields. We measured which older version came back and tested full reads in the separate paired experiment below.
+
 ## Paired test
 
 Each arm starts from its own empty repository. Generation 0 and generation 1 each have 300 files. Counts in the last three columns refer to generation 1 only. We restored generation 1 first, then generation 0. Every generation 0 check passed. No file or directory path was missing or extra.
@@ -52,6 +64,13 @@ python -B roundtrip.py --bin-dir $bin --scratch $scratch --files 300 --rounds 2 
 python -B roundtrip.py --bin-dir $bin --scratch $scratch --files 300 --rounds 2 --reread | Set-Content -Encoding utf8 paired-b.json
 python check.py paired-a.json paired-b.json
 python -B zip_updates.py --bin-dir $bin --scratch $scratch --check
+```
+
+The larger test writes and removes hundreds of thousands of temporary files. Allow time for disk I/O. The default size and count reproduce the ten-snapshot run.
+
+```powershell
+python -B roundtrip.py --bin-dir $bin --scratch $scratch | Set-Content -Encoding utf8 large.json
+python check.py large.json
 ```
 
 A matching comparison reproduces the known differences too. Without arguments, `check.py` summarizes the committed reports. The ZIP check requires Windows and Python 3.12+ and also checks the file identity and creation time comparisons. For exploration, use `--tools restic` or another subset with the main runner. The comparison script expects all three tools.
