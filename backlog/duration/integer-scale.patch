@@ -1,0 +1,21 @@
+--- a/src/dateutil/relativedelta.py
++++ b/src/dateutil/relativedelta.py
+@@ -501,7 +501,14 @@
++        def scale(value):
++            product = value * f
++            whole = int(product)
++            if type(other) is int and type(value) is float and product != whole:
++                return product
++            return whole
++
+         return self.__class__(years=int(self.years * f),
+                              months=int(self.months * f),
+-                             days=int(self.days * f),
+-                             hours=int(self.hours * f),
+-                             minutes=int(self.minutes * f),
+-                             seconds=int(self.seconds * f),
++                             days=scale(self.days),
++                             hours=scale(self.hours),
++                             minutes=scale(self.minutes),
++                             seconds=scale(self.seconds),
+                              microseconds=int(self.microseconds * f),

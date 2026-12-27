@@ -13,7 +13,7 @@ Each link opens a short example, an explanation of what was measured and command
 | [Restoring backups on Windows](backups/) | All paths survived. In the paired test, restic, Kopia and rustic each returned old bytes for 100 same-size edits with unchanged modification times. | Forced reads or hashing restored all 100 edits in the paired rerun. |
 | [Tables for AI document pipelines](documents/) | Four extractors retained every number across 512 pages. A reader following text order assigned 1,532 values to the wrong station or month on MarkItDown output. | pypdf layout mode and a coordinate-aware control recovered all 15,360 assignments here. |
 | [Two Papa Parse preview fixes](preview/) | Across 10,368 string configurations, #1240 fixed missed completions but left 331 row mismatches. A historical alternative missed writable completion in 88 duplex probes. | [Combining the counting rule with #1240](preview/step-count.patch) passed both matrices. |
-| [Four open dateutil reports](backlog/) | Both tested releases differed from our expectations on 23,353 of 201,564 targeted cases. A padded day could replace the supplied year with the default. | [Three small adapters](backlog/workarounds.py) passed their respective tests. |
+| [Four open dateutil reports](backlog/) | Both tested releases differed from our expectations on 23,353 of 201,564 targeted cases. A padded day could replace the supplied year with the default. | [Three small adapters](backlog/workarounds.py) and a [candidate for integer scaling](backlog/duration/) passed their respective tests. |
 | [100 years of clock changes](time/) | With pinned rules, seven half-hour slots can represent five distinct instants. 500 targeted forward transitions repeated at least one UTC time. | Skipping nonexistent times before counting matched the UTC reference on all 1,000 schedules. |
 | [Recomputing three astronomy papers](research/) | Hubble's 1929 group result rounds to 530. We recovered a later preprint's median of 72 but could not reproduce a symmetric ±3 from its printed table. | [Six input tables and the analysis](research/reproduce.py) separate rounding and model choices from missing data. |
 
@@ -25,6 +25,8 @@ Each link opens a short example, an explanation of what was measured and command
 | Does a CSV field survive a stream boundary? | [Seven Node regression tests](csv/regression.test.cjs) | A 100,000-row import returned every row, but 18 rows contained different text at a 64 KiB read size. |
 
 ## Start small
+
+For an offline check of the six studies, run `python -B check.py` from the repository root with Python 3.11+. It reconciles the recorded breakdowns, runs the document scoring tests and recomputes the astronomy results. To repeat the measurements with the actual parsers, date libraries and backup tools, follow the individual study guides.
 
 From the repository root, Python 3.11+ can check all generated ZIP entries against the standard library without installing anything.
 

@@ -95,3 +95,9 @@ fractional factors, sub-microsecond rounding, or time-zone transitions.
 All three adapters passed every case in their respective matrices on both
 releases. They are local options for these input formats and leave the
 installed library untouched.
+
+We also tested a [source-level candidate for #1318](duration/) against
+the release's 92 tests for `relativedelta`. It preserved integer scaling in
+both operand orders across the tested fractional inputs. The candidate
+leaves multiplication by 1.0 and division by 1 unchanged, so both can
+still truncate. The [local checks](duration/checks.py) make this limit explicit.

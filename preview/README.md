@@ -45,6 +45,14 @@ At review time #1240 was open and #1150 was closed without merging. The latter i
 - The same 2,592 configurations without a limit passed on all four builds, along with eight explicit abort controls per build. All 331 discrepancies involved unquoted automatic parsing. The fast path compares a physical line index to the limit, so it can finish early when several skipped lines precede a record. The adjusted parser leaves the limit to the wrapper that counts delivered rows after filtering.
 - [Stream inputs](streams.cjs) use six rows, four prefixes, two quoting modes, five chunk sizes and five limits. Each API has 160 configurations at or beyond the limit and 40 controls below it. We check data and both sides of completion after eight `setImmediate` turns, then destroy the fixture stream. For Readable input we check the source's `end` and Papa's `complete`. For Duplex we check `finish` and `end`. Every stream returned the expected rows. Missed events are observations within this horizon. These probes do not cover browser workers, files, slow producers or backpressure under load.
 
+## Upstream Node regression suite
+
+We ran the two upstream Node test files at the #1240 head against both that revision and the local adjustment. On this Windows host, both runs passed 275 tests, had 25 pending and timed out on the same [pause/resume test for #636](https://github.com/inj-src/PapaParse/blob/21406cd06949621d08dcf2f80913422290d6036c/tests/node-tests.js#L47). That test pauses and resumes for each of 2,001 rows and sets a 30-second limit.
+
+In a temporary copy we changed only that test's `this.timeout(30000)` to `this.timeout(120000)`. The assertions and library code stayed the same. Both then passed **276 tests** with **25 pending**. The individual test took 30.960 seconds on #1240 and 30.813 seconds on the local adjustment. These are single observations on a busy machine. We cannot claim a clean run under the original timeout or a speed improvement.
+
+To repeat the upstream portion, use a disposable checkout of [the pinned source and tests](https://github.com/inj-src/PapaParse/tree/21406cd06949621d08dcf2f80913422290d6036c). We used Node v24.19.0, Mocha 12.0.3 and Chai 4.5.0. Run `mocha tests/node-tests.js tests/test-cases.js` from that checkout, then repeat with the patch applied to `papaparse.js`. If testing an extended timeout, change only the line in the #636 Node test. We did not run the browser suite.
+
 ## Reproduce
 
 From this directory use a fresh temporary directory **outside any Git checkout**, Node 24 and Git. Here are PowerShell commands to fetch the three pinned source files. Inspect the files before executing them. [The upstream MIT license](LICENSE.papaparse) covers the patch context.
