@@ -1,0 +1,14 @@
+{
+  "leavitt.pdf": {
+    "url": "https://www.hep.shef.ac.uk/cartwright/phy306/papers/leavitt1912.pdf",
+    "sha256": "3381c14cbf784db9383a53cb5fcc2841044c6ba4e561eb13d0887ca06dc8831b"
+  },
+  "hubble.pdf": {
+    "url": "https://www.astro.puc.cl/~rparra/tools/PAPERS/hubble_1929.pdf",
+    "sha256": "5642cfa2a28f5364ca1c78b96a556e05ade9bf64bd14c446c136475125f54a3f"
+  },
+  "freedman.pdf": {
+    "url": "https://arxiv.org/pdf/astro-ph/0012376",
+    "sha256": "9fc8fdc1c6a18e2d4b5a74ba2607f677cc1a00498e105d4b4e8150b917ee2413"
+  }
+}

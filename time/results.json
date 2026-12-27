@@ -1,0 +1,184 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows",
+  "dateutil": "4.0.0",
+  "tzdata": "2026.6",
+  "iana": "2026f",
+  "epoch": {
+    "seconds": 172801,
+    "first_outside_int32": "2038-01-19T03:14:08+00:00",
+    "mismatches": 0,
+    "first_difference": null
+  },
+  "calendar": {
+    "rules": 49491,
+    "dates": 395928,
+    "invalid_candidates_skipped_by_reference": 39963,
+    "mismatched_rules": 0,
+    "first_difference": null,
+    "leap_day_example": [
+      "2096-02-29",
+      "2104-02-29"
+    ]
+  },
+  "zones": {
+    "America/New_York": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {
+        "rules": 100,
+        "nonexistent_labels": 200,
+        "rules_with_repeated_utc": 100,
+        "rules_with_reverse_step": 100,
+        "short_if_filtered_after_count": 100,
+        "raw_mismatches": 100,
+        "guarded_mismatches": 0
+      },
+      "fold": {
+        "rules": 100,
+        "nonexistent_labels": 0,
+        "rules_with_repeated_utc": 0,
+        "rules_with_reverse_step": 0,
+        "short_if_filtered_after_count": 0,
+        "raw_mismatches": 0,
+        "guarded_mismatches": 0
+      }
+    },
+    "America/Santiago": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {
+        "rules": 100,
+        "nonexistent_labels": 200,
+        "rules_with_repeated_utc": 100,
+        "rules_with_reverse_step": 100,
+        "short_if_filtered_after_count": 100,
+        "raw_mismatches": 100,
+        "guarded_mismatches": 0
+      },
+      "fold": {
+        "rules": 100,
+        "nonexistent_labels": 0,
+        "rules_with_repeated_utc": 0,
+        "rules_with_reverse_step": 0,
+        "short_if_filtered_after_count": 0,
+        "raw_mismatches": 0,
+        "guarded_mismatches": 0
+      }
+    },
+    "Europe/Berlin": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {
+        "rules": 100,
+        "nonexistent_labels": 200,
+        "rules_with_repeated_utc": 100,
+        "rules_with_reverse_step": 100,
+        "short_if_filtered_after_count": 100,
+        "raw_mismatches": 100,
+        "guarded_mismatches": 0
+      },
+      "fold": {
+        "rules": 100,
+        "nonexistent_labels": 0,
+        "rules_with_repeated_utc": 0,
+        "rules_with_reverse_step": 0,
+        "short_if_filtered_after_count": 0,
+        "raw_mismatches": 0,
+        "guarded_mismatches": 0
+      }
+    },
+    "Africa/Casablanca": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {},
+      "fold": {}
+    },
+    "Australia/Lord_Howe": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {
+        "rules": 100,
+        "nonexistent_labels": 100,
+        "rules_with_repeated_utc": 100,
+        "rules_with_reverse_step": 0,
+        "short_if_filtered_after_count": 100,
+        "raw_mismatches": 100,
+        "guarded_mismatches": 0
+      },
+      "fold": {
+        "rules": 100,
+        "nonexistent_labels": 0,
+        "rules_with_repeated_utc": 0,
+        "rules_with_reverse_step": 0,
+        "short_if_filtered_after_count": 0,
+        "raw_mismatches": 0,
+        "guarded_mismatches": 0
+      }
+    },
+    "Pacific/Chatham": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {
+        "rules": 100,
+        "nonexistent_labels": 200,
+        "rules_with_repeated_utc": 100,
+        "rules_with_reverse_step": 100,
+        "short_if_filtered_after_count": 100,
+        "raw_mismatches": 100,
+        "guarded_mismatches": 0
+      },
+      "fold": {
+        "rules": 100,
+        "nonexistent_labels": 0,
+        "rules_with_repeated_utc": 0,
+        "rules_with_reverse_step": 0,
+        "short_if_filtered_after_count": 0,
+        "raw_mismatches": 0,
+        "guarded_mismatches": 0
+      }
+    },
+    "Asia/Kathmandu": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {},
+      "fold": {}
+    },
+    "Asia/Shanghai": {
+      "utc_midnights": 36524,
+      "offset_disagreements": 0,
+      "first_offset_difference": null,
+      "gap": {},
+      "fold": {}
+    }
+  },
+  "totals": {
+    "gap": {
+      "rules": 500,
+      "nonexistent_labels": 900,
+      "rules_with_repeated_utc": 500,
+      "rules_with_reverse_step": 400,
+      "short_if_filtered_after_count": 500,
+      "raw_mismatches": 500,
+      "guarded_mismatches": 0
+    },
+    "fold": {
+      "rules": 500,
+      "nonexistent_labels": 0,
+      "rules_with_repeated_utc": 0,
+      "rules_with_reverse_step": 0,
+      "short_if_filtered_after_count": 0,
+      "raw_mismatches": 0,
+      "guarded_mismatches": 0
+    },
+    "utc_midnights": 292192,
+    "offset_disagreements": 0
+  }
+}

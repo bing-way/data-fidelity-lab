@@ -1,0 +1,45 @@
+{
+  "adapter_checks_passed": 201564,
+  "calendar_dates": {
+    "space_after_comma": {
+      "invalid_rejected": 320,
+      "valid_correct": 22720
+    },
+    "tight_1_digit_day": {
+      "valid_correct": 5184
+    },
+    "tight_2_digit_day": {
+      "invalid_accepted": 16,
+      "invalid_rejected": 304,
+      "valid_correct": 1462,
+      "valid_rejected": 8,
+      "valid_wrong": 16066
+    }
+  },
+  "cases": 201564,
+  "details": {
+    "invalid_accepted_with_default_year": 16,
+    "invalid_week_maps_to_next_year_week_01": 2303,
+    "valid_leap_day_rejected": 8,
+    "valid_wrong_with_default_year": 16066
+  },
+  "durations": {
+    "multiply_by_one": {
+      "correct": 84,
+      "wrong": 560
+    },
+    "other_factors": {
+      "correct": 2040,
+      "wrong": 4400
+    }
+  },
+  "iso_weeks": {
+    "week_53": {
+      "invalid_accepted": 2303,
+      "valid_correct": 497
+    },
+    "weeks_01_to_52": {
+      "valid_correct": 145600
+    }
+  }
+}

@@ -1,8 +1,23 @@
 # Data Fidelity Lab
 
-[中文说明](README.zh-CN.md) · [ZIP filenames](zip/) · [CSV streams](csv/)
+[中文说明](README.zh-CN.md) · [Reproduction guides](#six-more-experiments) · [ZIP filenames](zip/) · [CSV streams](csv/)
 
-Two ways to lose information while still getting a successful conversion. All fixtures are generated locally. There are no real customer records, private archives or bundled application builds.
+Can you still trust a record after it has been parsed, converted or restored? We compare individual fields, timestamps and file contents against known inputs. The historical studies work backwards from published tables. The software experiments use generated inputs and contain no customer records, private archives or bundled application builds.
+
+## Six more experiments
+
+Each link opens a short example, an explanation of what was measured and commands to rerun it.
+
+| Study | What we found | What helped |
+|---|---|---|
+| [Restoring backups on Windows](backups/) | All paths survived. In the paired test, restic, Kopia and rustic each returned old bytes for 100 same-size edits with unchanged modification times. | Forced reads or hashing restored all 100 edits in the paired rerun. |
+| [Tables for AI document pipelines](documents/) | Four extractors retained every number across 512 pages. A reader following text order assigned 1,532 values to the wrong station or month on MarkItDown output. | pypdf layout mode and a coordinate-aware control recovered all 15,360 assignments here. |
+| [Two Papa Parse preview fixes](preview/) | Across 10,368 string configurations, #1240 fixed missed completions but left 331 row mismatches. A historical alternative missed writable completion in 88 duplex probes. | [Combining the counting rule with #1240](preview/step-count.patch) passed both matrices. |
+| [Four open dateutil reports](backlog/) | Both tested releases differed from our expectations on 23,353 of 201,564 targeted cases. A padded day could replace the supplied year with the default. | [Three small adapters](backlog/workarounds.py) passed their respective tests. |
+| [100 years of clock changes](time/) | With pinned rules, seven half-hour slots can represent five distinct instants. 500 targeted forward transitions repeated at least one UTC time. | Skipping nonexistent times before counting matched the UTC reference on all 1,000 schedules. |
+| [Recomputing three astronomy papers](research/) | Hubble's 1929 group result rounds to 530. We recovered a later preprint's median of 72 but could not reproduce a symmetric ±3 from its printed table. | [Six input tables and the analysis](research/reproduce.py) separate rounding and model choices from missing data. |
+
+## Original conversion tests
 
 | What to check | Reproducer | Observed on the pinned Windows runs |
 |---|---|---|
@@ -29,4 +44,4 @@ The ZIP test checks file headings separately from body text. The CSV test compar
 
 These are deliberately selected boundary cases. The counts describe the fixtures, not production failure rates. Each study identifies the source revision and reports limitations. The upstream projects have not endorsed these findings.
 
-AI-assisted development and local verification. Original work is available under the [MIT license](LICENSE). The ZIP patch includes context from MarkItDown under its [upstream license](zip/LICENSE.markitdown).
+AI-assisted development and local verification. Original work is available under the [MIT license](LICENSE). The patches include code from [MarkItDown](zip/LICENSE.markitdown) and [Papa Parse](preview/LICENSE.papaparse) under their respective upstream licenses.

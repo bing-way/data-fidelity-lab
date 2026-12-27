@@ -1,0 +1,735 @@
+{
+  "base": {
+    "sha256LF": "41b0e150e3f923e718c78a0a3bc150ce4770e4025bd10f08a629e380fd20d854",
+    "all": {
+      "cases": 10368,
+      "wrongRows": 331,
+      "missingComplete": 6398,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 6729
+    },
+    "noLimit": {
+      "cases": 2592,
+      "wrongRows": 0,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 0
+    },
+    "byGap": {
+      "plain": {
+        "cases": 1152,
+        "wrongRows": 0,
+        "missingComplete": 768,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 768
+      },
+      "blank": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 1400,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1400
+      },
+      "doubleBlank": {
+        "cases": 2304,
+        "wrongRows": 132,
+        "missingComplete": 1400,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1532
+      },
+      "comments": {
+        "cases": 2304,
+        "wrongRows": 76,
+        "missingComplete": 1426,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1502
+      },
+      "mixed": {
+        "cases": 2304,
+        "wrongRows": 123,
+        "missingComplete": 1404,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1527
+      }
+    },
+    "byMode": {
+      "auto": {
+        "cases": 3456,
+        "wrongRows": 331,
+        "missingComplete": 1790,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 2121
+      },
+      "slow": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 2304,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 2304
+      },
+      "quoted": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 2304,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 2304
+      }
+    },
+    "byChunkSize": {
+      "1": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 1728,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1728
+      },
+      "3": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 1728,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1728
+      },
+      "16": {
+        "cases": 2592,
+        "wrongRows": 19,
+        "missingComplete": 1702,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1721
+      },
+      "whole": {
+        "cases": 2592,
+        "wrongRows": 312,
+        "missingComplete": 1240,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 1552
+      }
+    },
+    "abortControls": 8,
+    "firstMissingComplete": {
+      "opts": {
+        "gap": "plain",
+        "position": 0,
+        "mode": "auto",
+        "header": false,
+        "newline": "\n",
+        "terminal": false,
+        "count": 2,
+        "preview": 1,
+        "chunkSize": 0
+      },
+      "wrongRows": false,
+      "complete": 0,
+      "diagnostic": false,
+      "input": "0,v0\n1,v1",
+      "expected": [
+        [
+          "0",
+          "v0"
+        ]
+      ],
+      "rows": [
+        [
+          "0",
+          "v0"
+        ]
+      ]
+    },
+    "firstWrongRows": {
+      "opts": {
+        "gap": "doubleBlank",
+        "position": 0,
+        "mode": "auto",
+        "header": false,
+        "newline": "\n",
+        "terminal": false,
+        "count": 2,
+        "preview": 1,
+        "chunkSize": 0
+      },
+      "wrongRows": true,
+      "complete": 1,
+      "diagnostic": false,
+      "input": "\n\n0,v0\n1,v1",
+      "expected": [
+        [
+          "0",
+          "v0"
+        ]
+      ],
+      "rows": []
+    },
+    "streams": {
+      "readableAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 43,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 43,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 43
+      },
+      "readableBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "duplexAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 43,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 43,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 43
+      },
+      "duplexBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      }
+    }
+  },
+  "pr1240": {
+    "sha256LF": "c1163dee6a998e83919ece8ff46b6e1c6e286e780628b0de3953b477c2f116ea",
+    "all": {
+      "cases": 10368,
+      "wrongRows": 331,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 331
+    },
+    "noLimit": {
+      "cases": 2592,
+      "wrongRows": 0,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 0
+    },
+    "byGap": {
+      "plain": {
+        "cases": 1152,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "blank": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "doubleBlank": {
+        "cases": 2304,
+        "wrongRows": 132,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 132
+      },
+      "comments": {
+        "cases": 2304,
+        "wrongRows": 76,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 76
+      },
+      "mixed": {
+        "cases": 2304,
+        "wrongRows": 123,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 123
+      }
+    },
+    "byMode": {
+      "auto": {
+        "cases": 3456,
+        "wrongRows": 331,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 331
+      },
+      "slow": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "quoted": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "byChunkSize": {
+      "1": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "3": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "16": {
+        "cases": 2592,
+        "wrongRows": 19,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 19
+      },
+      "whole": {
+        "cases": 2592,
+        "wrongRows": 312,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 312
+      }
+    },
+    "abortControls": 8,
+    "firstWrongRows": {
+      "opts": {
+        "gap": "doubleBlank",
+        "position": 0,
+        "mode": "auto",
+        "header": false,
+        "newline": "\n",
+        "terminal": false,
+        "count": 2,
+        "preview": 1,
+        "chunkSize": 0
+      },
+      "wrongRows": true,
+      "complete": 1,
+      "diagnostic": false,
+      "input": "\n\n0,v0\n1,v1",
+      "expected": [
+        [
+          "0",
+          "v0"
+        ]
+      ],
+      "rows": []
+    },
+    "streams": {
+      "readableAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "readableBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "duplexAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "duplexBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      }
+    }
+  },
+  "pr1150": {
+    "sha256LF": "766ceb528047bb579dc461aa2083fece81289569e4a9ebcbe8a91c2458c3cc68",
+    "all": {
+      "cases": 10368,
+      "wrongRows": 0,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 0
+    },
+    "noLimit": {
+      "cases": 2592,
+      "wrongRows": 0,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 0
+    },
+    "byGap": {
+      "plain": {
+        "cases": 1152,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "blank": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "doubleBlank": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "comments": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "mixed": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "byMode": {
+      "auto": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "slow": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "quoted": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "byChunkSize": {
+      "1": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "3": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "16": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "whole": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "abortControls": 8,
+    "streams": {
+      "readableAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "readableBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "duplexAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 88,
+        "missingCompletion": 0,
+        "missingFinish": 88,
+        "reportedErrors": 0,
+        "failedAny": 88
+      },
+      "duplexBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      }
+    }
+  },
+  "candidate": {
+    "sha256LF": "2f086c9f0f7e8a74053c6e2fb30bbf96fea704872f102e4d1f3eb1f028def9bf",
+    "all": {
+      "cases": 10368,
+      "wrongRows": 0,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 0
+    },
+    "noLimit": {
+      "cases": 2592,
+      "wrongRows": 0,
+      "missingComplete": 0,
+      "repeatedComplete": 0,
+      "diagnostic": 0,
+      "failedEitherContract": 0
+    },
+    "byGap": {
+      "plain": {
+        "cases": 1152,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "blank": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "doubleBlank": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "comments": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "mixed": {
+        "cases": 2304,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "byMode": {
+      "auto": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "slow": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "quoted": {
+        "cases": 3456,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "byChunkSize": {
+      "1": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "3": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "16": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      },
+      "whole": {
+        "cases": 2592,
+        "wrongRows": 0,
+        "missingComplete": 0,
+        "repeatedComplete": 0,
+        "diagnostic": 0,
+        "failedEitherContract": 0
+      }
+    },
+    "abortControls": 8,
+    "streams": {
+      "readableAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "readableBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "duplexAtOrOverLimit": {
+        "cases": 160,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      },
+      "duplexBelowLimit": {
+        "cases": 40,
+        "wrongRows": 0,
+        "badCompletionCount": 0,
+        "badSourceOrWriteFinishCount": 0,
+        "missingCompletion": 0,
+        "missingFinish": 0,
+        "reportedErrors": 0,
+        "failedAny": 0
+      }
+    }
+  }
+}

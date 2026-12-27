@@ -1,0 +1,92 @@
+{
+  "platform": "Windows",
+  "python": "3.12.14",
+  "files_per_snapshot": 300,
+  "snapshots": 2,
+  "reread": true,
+  "results": {
+    "restic": [
+      {
+        "generation": 1,
+        "paths": 300,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "different_matching_initial": 0,
+        "examples": []
+      },
+      {
+        "generation": 0,
+        "paths": 300,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "different_matching_initial": 0,
+        "examples": []
+      }
+    ],
+    "kopia": [
+      {
+        "generation": 1,
+        "paths": 300,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "different_matching_initial": 0,
+        "examples": []
+      },
+      {
+        "generation": 0,
+        "paths": 300,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "different_matching_initial": 0,
+        "examples": []
+      }
+    ],
+    "rustic": [
+      {
+        "generation": 1,
+        "paths": 300,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "different_matching_initial": 0,
+        "examples": []
+      },
+      {
+        "generation": 0,
+        "paths": 300,
+        "missing": 0,
+        "extra": 0,
+        "missing_dirs": 0,
+        "extra_dirs": 0,
+        "different_bytes": 0,
+        "in_preserved_group": 0,
+        "different_matching_initial": 0,
+        "examples": []
+      }
+    ]
+  },
+  "executables_sha256": {
+    "restic": "2683eb2b061f11568b9132ac0242f183ba4b3a0ed7630f1186a57e889c82a0e2",
+    "kopia": "96c0946314b50dcc7c5ae9d3ec7e3763e742fcebf7d5cbebdaac3ceee5fb3bd7",
+    "rustic": "168e3b54aff10503fb0f936e002df5096b7b54e0fe31de5a41aa44450d5d4c33"
+  }
+}
